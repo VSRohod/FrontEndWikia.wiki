@@ -1,0 +1,1 @@
+Fala pessoal! Tranquilos? Aqui é uma página onde vocês podem sugerir novas atualizações possíveis para o blog de Front end e possíveis melhorias!
