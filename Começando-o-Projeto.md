@@ -1,1 +1,1 @@
-Fala pessoal! Tranquilos? Aqui é uma página onde vocês podem sugerir novas atualizações possíveis para o blog de Front end e possíveis melhorias!
+Fala pessoal! Tranquilos? Aqui é uma página onde desenvolveremos para fins didáticos da área de Front-End que pode ajudar e muito a vida de diversas pessoas na hora de estudar!
